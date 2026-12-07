@@ -26,7 +26,7 @@ include:
 
  # totem
   - board: xiao_ble//zmk
-    shield: totem_dongle dongle_display
+    shield: totem_dongle rgbled_adapter
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: totem_dongle
 #  - board: xiao_ble//zmk
