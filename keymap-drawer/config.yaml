@@ -98,7 +98,7 @@ parse_config:
 
   zmk_combos:
     combo_star:   {align: top}
-    combo_star_n:   {align: top}
+    combo_star_n:   {align: top, o: 0.25}
     combo_stdio:  {align: bottom}
     
   zmk_keycode_map:

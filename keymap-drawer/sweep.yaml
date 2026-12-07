@@ -254,6 +254,7 @@ combos:
   k: KP*
   l: [SYS]
   a: top
+  o: 0.25
 - p: [16, 7]
   k: KP/
   l: [SYS]

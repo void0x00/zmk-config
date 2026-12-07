@@ -1135,10 +1135,10 @@ path.combo { stroke: #7f7f7f; }
 <text x="609" y="42" class="combo tap">KP-</text>
 </g>
 <g class="combo combopos-4">
-<path d="M609,27 h-24 a6.0,6.0 0 0 0 -6.0,6.0 v4" class="combo"/>
-<path d="M609,27 h24 a6.0,6.0 0 0 1 6.0,6.0 v33" class="combo"/>
-<rect rx="6" ry="6" x="595" y="14" width="28" height="26" class="combo"/>
-<text x="609" y="27" class="combo tap">KP*</text>
+<path d="M609,13 h-24 a6.0,6.0 0 0 0 -6.0,6.0 v18" class="combo"/>
+<path d="M609,13 h24 a6.0,6.0 0 0 1 6.0,6.0 v47" class="combo"/>
+<rect rx="6" ry="6" x="595" y="0" width="28" height="26" class="combo"/>
+<text x="609" y="13" class="combo tap">KP*</text>
 </g>
 <g class="combo combopos-5">
 <rect rx="6" ry="6" x="595" y="57" width="28" height="26" class="combo"/>
