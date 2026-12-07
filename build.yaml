@@ -26,18 +26,18 @@ include:
 
  # totem
   - board: xiao_ble
-    shield: totem_dongle rgbled_adapter
+    shield: totem_dongle
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: totem_dongle
 #  - board: xiao_ble
-#    shield: totem_left rgbled_adapter
+#    shield: totem_left
 #    artifact-name: totem_central_left
   - board: xiao_ble
-    shield: totem_left rgbled_adapter
+    shield: totem_left
     cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: totem_peripheral_left
   - board: xiao_ble
-    shield: totem_right rgbled_adapter
+    shield: totem_right
     artifact-name: totem_peripheral_right
     
   # reset
