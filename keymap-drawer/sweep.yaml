@@ -29,7 +29,7 @@ layers:
   - N
   - M
   - {t: ',', h: Shift}
-  - {t: ., h: Ctl+SPC}
+  - {t: ., h: Alt}
   - /
   - {t: SPC, h: NAV}
   - {t: Tab, h: SYS}
@@ -215,6 +215,7 @@ combos:
 - p: [14, 15]
   k: Studio Unlock
   l: [SYS]
+  a: bottom
 - p: [13, 16]
   k: {t: DEF, h: toggle}
   l: [NUM, NAV, SYS]
