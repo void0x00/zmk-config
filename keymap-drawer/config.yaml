@@ -99,6 +99,7 @@ parse_config:
   zmk_combos:
     combo_star:   {align: top}
     combo_star_n:   {align: top}
+    combo_stdio:  {align: down}
     
   zmk_keycode_map:
     # custom mappings
